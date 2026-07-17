@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mayank Singh is an aspiring AI Engineer building practical systems with Python, machine learning, RAG, computer vision, and automation.">
+    <meta name="description" content="Mayank Singh is an aspiring AI Engineer building practical systems with Python, RAG, computer vision, intelligent automation, and full-stack engineering.">
     <meta name="theme-color" content="#07111f">
-    <meta property="og:title" content="Mayank Singh | Aspiring AI Engineer">
-    <meta property="og:description" content="Building practical AI, automation, and software systems from idea to implementation.">
+    <meta property="og:title" content="Mayank Singh | AI Engineering Portfolio">
+    <meta property="og:description" content="Explore practical AI systems across computer vision, RAG, agents, automation, data, and full-stack engineering.">
     <meta property="og:type" content="website">
-    <title>Mayank Singh | Aspiring AI Engineer</title>
+    <meta property="og:url" content="https://mayanksingh-git-coder.github.io/mayank-portfolio/">
+    <title>Mayank Singh | AI Engineering Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -20,10 +22,14 @@
     <header class="site-header">
         <nav class="nav container" aria-label="Primary navigation">
             <a class="brand" href="#top" aria-label="Mayank Singh home">MS<span>.</span></a>
-            <div class="nav-links">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-menu">
                 <a href="#about">About</a>
                 <a href="#projects">Projects</a>
                 <a href="#skills">Skills</a>
+                <a href="#journey">Journey</a>
                 <a href="#credentials">Credentials</a>
             </div>
             <a class="nav-cta" href="mailto:mayanksingh.mie@gmail.com">Let's connect</a>
@@ -31,21 +37,22 @@
     </header>
 
     <main id="main-content">
-        <section class="hero" id="top">
+        <section class="hero" id="top" data-section="top">
             <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
             <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
             <div class="container hero-grid">
                 <div class="hero-copy">
-                    <p class="eyebrow"><span class="status-dot"></span> Open to learning, collaboration, and AI opportunities</p>
+                    <p class="eyebrow"><span class="status-dot"></span> Open to AI internships, collaboration, and ambitious ideas</p>
                     <h1>Building practical AI systems with <span>curiosity and purpose.</span></h1>
                     <p class="hero-intro">
-                        I'm <strong>Mayank Singh</strong>, an aspiring AI Engineer and BCA student in
-                        Artificial Intelligence &amp; Data Science. I turn ideas into useful products with
-                        Python, RAG, computer vision, automation, and modern backend tools.
+                        I'm <strong>Mayank Singh</strong>, an aspiring AI Engineer and BCA (Hons.) student in
+                        Artificial Intelligence &amp; Data Science at Graphic Era Deemed to be University.
+                        I turn ideas into useful, testable products across RAG, computer vision, agents,
+                        automation, and modern backend engineering.
                     </p>
                     <div class="hero-actions">
-                        <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
-                        <a class="button button-secondary" href="https://github.com/mayanksingh-GIT-CODER" target="_blank" rel="noreferrer">View GitHub</a>
+                        <a class="button button-primary" href="#projects">Explore my systems <span aria-hidden="true">→</span></a>
+                        <a class="button button-secondary" href="https://github.com/mayanksingh-GIT-CODER" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="quick-links" aria-label="Profile links">
                         <a href="https://www.linkedin.com/in/mayank-singh-py/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -56,26 +63,34 @@
                     </div>
                 </div>
 
-                <aside class="hero-card" aria-label="Current focus">
+                <aside class="hero-card" aria-label="Current engineering dashboard">
                     <div class="terminal-bar" aria-hidden="true">
                         <span></span><span></span><span></span>
                         <p>mayank@ai-lab</p>
                     </div>
                     <div class="terminal-content">
-                        <p class="code-comment">// current direction</p>
-                        <p><span class="code-key">role</span>: <span class="code-value">"Aspiring AI Engineer"</span></p>
-                        <p><span class="code-key">focus</span>: [</p>
-                        <p class="code-indent"><span class="code-value">"RAG &amp; LLM applications"</span>,</p>
-                        <p class="code-indent"><span class="code-value">"Computer vision"</span>,</p>
-                        <p class="code-indent"><span class="code-value">"Intelligent automation"</span></p>
+                        <p class="code-comment">// engineering dashboard</p>
+                        <p><span class="code-key">role</span>: <span class="code-value">"AI Engineer in progress"</span></p>
+                        <p><span class="code-key">building</span>: <span class="code-value rotating-focus" aria-live="polite">"reliable RAG systems"</span></p>
+                        <p><span class="code-key">principles</span>: [</p>
+                        <p class="code-indent"><span class="code-value">"useful over flashy"</span>,</p>
+                        <p class="code-indent"><span class="code-value">"evidence over claims"</span>,</p>
+                        <p class="code-indent"><span class="code-value">"progress over perfection"</span></p>
                         <p>]</p>
-                        <p><span class="code-key">mindset</span>: <span class="code-value">"learn → build → improve"</span></p>
+                        <div class="build-status"><span></span> Portfolio systems online</div>
                     </div>
                 </aside>
             </div>
+
+            <div class="container metrics" aria-label="Portfolio highlights">
+                <div class="metric"><strong data-target="23" data-suffix="+">23+</strong><span>Professional projects</span></div>
+                <div class="metric"><strong data-target="19">19</strong><span>Coursera certificates</span></div>
+                <div class="metric"><strong data-target="4">4</strong><span>Engineering domains</span></div>
+                <div class="metric"><strong data-target="1">1</strong><span>Flagship HCI system</span></div>
+            </div>
         </section>
 
-        <section class="section" id="about">
+        <section class="section" id="about" data-section="about">
             <div class="container about-grid">
                 <div>
                     <p class="section-label">01 / About</p>
@@ -84,13 +99,14 @@
                 <div class="about-copy">
                     <p>
                         I enjoy understanding how systems work, then rebuilding them into something useful.
-                        My journey started with Python fundamentals and practical automation. It is now growing
-                        into machine learning, generative AI, retrieval-augmented generation, computer vision,
-                        APIs, and full-stack product development.
+                        My journey started with Python fundamentals and practical automation. It now spans
+                        machine learning, generative AI, retrieval-augmented generation, computer vision,
+                        agentic workflows, APIs, and full-stack product delivery.
                     </p>
                     <p>
                         I value steady progress over shortcuts. Every project is a chance to strengthen my
-                        engineering judgment, document what I learn, and create work that can help real people.
+                        engineering judgment, document what I learn, test risky assumptions, and create work
+                        that is transparent about both its capabilities and limits.
                     </p>
                     <div class="principles">
                         <div><strong>01</strong><span>Learn deeply</span></div>
@@ -101,112 +117,224 @@
             </div>
         </section>
 
-        <section class="section section-tinted" id="projects">
+        <section class="section section-tinted" id="projects" data-section="projects">
             <div class="container">
                 <div class="section-heading">
                     <div>
-                        <p class="section-label">02 / Selected work</p>
-                        <h2>Projects that show how I think and build.</h2>
+                        <p class="section-label">02 / Project dashboard</p>
+                        <h2>Complete systems, not isolated experiments.</h2>
+                        <p class="section-support">Filter the portfolio by engineering domain. Every card links to a public repository with implementation details.</p>
                     </div>
                     <a class="text-link" href="https://github.com/mayanksingh-GIT-CODER?tab=repositories" target="_blank" rel="noreferrer">All repositories <span aria-hidden="true">↗</span></a>
                 </div>
 
-                <div class="projects-grid">
-                    <article class="project-card project-featured">
-                        <div class="project-number">01</div>
+                <div class="project-toolbar">
+                    <div class="project-filters" role="group" aria-label="Filter projects">
+                        <button class="filter-button active" type="button" data-filter="featured" aria-pressed="true">Featured</button>
+                        <button class="filter-button" type="button" data-filter="ai">AI &amp; RAG</button>
+                        <button class="filter-button" type="button" data-filter="vision">Vision</button>
+                        <button class="filter-button" type="button" data-filter="automation">Automation</button>
+                        <button class="filter-button" type="button" data-filter="data">Data &amp; ML</button>
+                        <button class="filter-button" type="button" data-filter="all">All projects</button>
+                    </div>
+                    <p class="project-result" aria-live="polite"><strong id="project-count">6</strong> projects shown</p>
+                </div>
+
+                <div class="projects-grid" id="project-grid">
+                    <article class="project-card project-featured" data-category="featured vision">
+                        <div class="project-top"><span class="project-number">01</span><span class="project-status">Flagship</span></div>
                         <div>
-                            <p class="project-type">Computer Vision · Python · Unity</p>
+                            <p class="project-type">Computer Vision · Human–Computer Interaction</p>
                             <h3>Gesture Unity Bridge</h3>
-                            <p>A human-computer interaction system that connects real-time gestures and clap detection to cinematic Unity experiences.</p>
-                            <div class="tags"><span>MediaPipe</span><span>OpenCV</span><span>WebSockets</span></div>
+                            <p>Real-time hand gestures and clap detection drive a complete Unity cinematic experience through typed WebSocket events.</p>
+                            <div class="tags"><span>MediaPipe</span><span>OpenCV</span><span>Unity</span><span>WebSockets</span></div>
                         </div>
-                        <a href="https://github.com/mayanksingh-GIT-CODER/gesture-unity-bridge" target="_blank" rel="noreferrer" aria-label="View Gesture Unity Bridge on GitHub">View project <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/gesture-unity-bridge" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
                     </article>
 
-                    <article class="project-card">
-                        <div class="project-number">02</div>
+                    <article class="project-card" data-category="featured ai automation">
+                        <div class="project-top"><span class="project-number">02</span><span class="project-status">Multimodal</span></div>
                         <div>
-                            <p class="project-type">Generative AI · RAG</p>
+                            <p class="project-type">AI Assistant · Safe Tool Use</p>
+                            <h3>AI Personal Assistant</h3>
+                            <p>Voice, vision, PDF grounding, explicit memory, and approval-gated Calendar and Gmail actions in one auditable assistant.</p>
+                            <div class="tags"><span>FastAPI</span><span>Streamlit</span><span>Vision</span><span>Tools</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/ai-personal-assistant" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="featured ai">
+                        <div class="project-top"><span class="project-number">03</span><span class="project-status">Citation-first</span></div>
+                        <div>
+                            <p class="project-type">Generative AI · Retrieval</p>
                             <h3>RAG Chatbot</h3>
-                            <p>A document question-answering application designed around retrieval, grounded responses, and a clear user workflow.</p>
-                            <div class="tags"><span>LangChain</span><span>FastAPI</span><span>Vector DB</span></div>
+                            <p>Private PDF question answering with grounded citations, local retrieval, persistent indexing, and an optional Gemini layer.</p>
+                            <div class="tags"><span>LangChain</span><span>SQLite</span><span>FastAPI</span><span>RAG</span></div>
                         </div>
-                        <a href="https://github.com/mayanksingh-GIT-CODER/rag-chatbot-langchain" target="_blank" rel="noreferrer" aria-label="View RAG Chatbot on GitHub">View project <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/rag-chatbot-langchain" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
                     </article>
 
-                    <article class="project-card">
-                        <div class="project-number">03</div>
+                    <article class="project-card" data-category="featured automation">
+                        <div class="project-top"><span class="project-number">04</span><span class="project-status">Governed</span></div>
                         <div>
-                            <p class="project-type">Agents · Automation</p>
-                            <h3>AI Automation Agent</h3>
-                            <p>An automation-focused AI agent exploring tool use, structured workflows, and integrations for repetitive knowledge work.</p>
-                            <div class="tags"><span>Python</span><span>LangGraph</span><span>n8n</span></div>
+                            <p class="project-type">Business Workflows · Auditability</p>
+                            <h3>AI Business Automation Platform</h3>
+                            <p>Reusable HR, finance, marketing, email, and reporting workflows with approvals, templates, and audit logs.</p>
+                            <div class="tags"><span>Python</span><span>Workflows</span><span>Approvals</span><span>Audit Logs</span></div>
                         </div>
-                        <a href="https://github.com/mayanksingh-GIT-CODER/ai-automation-agent" target="_blank" rel="noreferrer" aria-label="View AI Automation Agent on GitHub">View project <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/ai-business-automation-platform" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
                     </article>
 
-                    <article class="project-card">
-                        <div class="project-number">04</div>
+                    <article class="project-card" data-category="featured ai automation">
+                        <div class="project-top"><span class="project-number">05</span><span class="project-status">Full stack</span></div>
                         <div>
-                            <p class="project-type">Software · Data</p>
+                            <p class="project-type">Explainable AI · Product Delivery</p>
+                            <h3>SignalDesk AI</h3>
+                            <p>Explainable support-ticket triage with PII redaction, typed batch APIs, and a responsive React operations dashboard.</p>
+                            <div class="tags"><span>FastAPI</span><span>React</span><span>Vite</span><span>Docker</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/ai-app-deployed-fastapi-react" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="featured data">
+                        <div class="project-top"><span class="project-number">06</span><span class="project-status">Explainable ML</span></div>
+                        <div>
+                            <p class="project-type">Forecasting · Anomaly Detection</p>
+                            <h3>SpendScope ML</h3>
+                            <p>Expense analytics with forecasting, anomaly detection, merchant classification, diagnostics, and interactive reporting.</p>
+                            <div class="tags"><span>Scikit-learn</span><span>Pandas</span><span>Plotly</span><span>Streamlit</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/expense-analyzer-ml" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="vision" hidden>
+                        <div class="project-top"><span class="project-number">07</span><span class="project-status">Privacy-first</span></div>
+                        <div>
+                            <p class="project-type">Offline Computer Vision</p>
+                            <h3>VisionPulse</h3>
+                            <p>Real-time face and person detection with local processing, privacy blur, webcam and video support, and a Streamlit demo.</p>
+                            <div class="tags"><span>OpenCV</span><span>Python</span><span>Streamlit</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/realtime-object-detector" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="ai" hidden>
+                        <div class="project-top"><span class="project-number">08</span><span class="project-status">Multi-agent</span></div>
+                        <div>
+                            <p class="project-type">Planner · Researcher · Coder · Reviewer</p>
+                            <h3>Multi-Agent AI Assistant</h3>
+                            <p>An auditable agent team with structured handoffs, SQLite history, a FastAPI backend, and optional Gemini integration.</p>
+                            <div class="tags"><span>Agents</span><span>FastAPI</span><span>SQLite</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/multi-agent-ai-assistant" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="ai" hidden>
+                        <div class="project-top"><span class="project-number">09</span><span class="project-status">Security-aware</span></div>
+                        <div>
+                            <p class="project-type">Repository Intelligence</p>
+                            <h3>AI Code Reviewer</h3>
+                            <p>Safe ZIP analysis for Python repositories with line-level findings, complexity signals, and security-focused recommendations.</p>
+                            <div class="tags"><span>Python</span><span>Static Analysis</span><span>FastAPI</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/ai-code-reviewer" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="data ai" hidden>
+                        <div class="project-top"><span class="project-number">10</span><span class="project-status">Natural language</span></div>
+                        <div>
+                            <p class="project-type">Data Analysis · Explainable Answers</p>
+                            <h3>CSV AI Analyzer</h3>
+                            <p>Natural-language analytics for CSV and Excel with deterministic calculations, Plotly charts, APIs, and optional AI explanations.</p>
+                            <div class="tags"><span>Pandas</span><span>Plotly</span><span>FastAPI</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/csv-ai-analyzer" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="data" hidden>
+                        <div class="project-top"><span class="project-number">11</span><span class="project-status">Production-minded</span></div>
+                        <div>
+                            <p class="project-type">Personal Finance · Reporting</p>
                             <h3>Finance Tracker Pro</h3>
-                            <p>A structured personal-finance application for tracking income, expenses, reports, and data-driven financial habits.</p>
-                            <div class="tags"><span>Python</span><span>SQLite</span><span>Charts</span></div>
+                            <p>Privacy-first finance dashboard with authentication, reports, CSV export, automated tests, CI, and Docker support.</p>
+                            <div class="tags"><span>Python</span><span>SQLite</span><span>Charts</span><span>Docker</span></div>
                         </div>
-                        <a href="https://github.com/mayanksingh-GIT-CODER/finance-tracker-pro" target="_blank" rel="noreferrer" aria-label="View Finance Tracker Pro on GitHub">View project <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/finance-tracker-pro" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project-card" data-category="ai" hidden>
+                        <div class="project-top"><span class="project-number">12</span><span class="project-status">Privacy-first</span></div>
+                        <div>
+                            <p class="project-type">NLP · Career Intelligence</p>
+                            <h3>AI Resume Analyzer</h3>
+                            <p>Explainable ATS scoring, skill detection, keyword-gap analysis, actionable improvement guidance, and PDF reports.</p>
+                            <div class="tags"><span>NLP</span><span>ATS</span><span>Streamlit</span></div>
+                        </div>
+                        <a href="https://github.com/mayanksingh-GIT-CODER/ai-resume-analyzer" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
                     </article>
                 </div>
+
+                <noscript><p class="noscript-note">JavaScript is disabled. Visit my <a href="https://github.com/mayanksingh-GIT-CODER?tab=repositories">GitHub repositories</a> to explore every project.</p></noscript>
             </div>
         </section>
 
-        <section class="section" id="skills">
+        <section class="section" id="skills" data-section="skills">
             <div class="container skills-grid">
                 <div>
-                    <p class="section-label">03 / Capabilities</p>
-                    <h2>The toolkit behind my work.</h2>
+                    <p class="section-label">03 / Engineering toolkit</p>
+                    <h2>From model behavior to product delivery.</h2>
                     <p class="section-support">I focus on technologies that help me move from experimentation to reliable, usable software.</p>
                 </div>
                 <div class="skill-groups">
-                    <div class="skill-group">
-                        <p>AI &amp; Machine Learning</p>
-                        <div class="skill-list"><span>LangChain</span><span>LangGraph</span><span>Scikit-learn</span><span>Computer Vision</span><span>RAG</span><span>Prompt Engineering</span></div>
-                    </div>
-                    <div class="skill-group">
-                        <p>Engineering</p>
-                        <div class="skill-list"><span>Python</span><span>FastAPI</span><span>REST APIs</span><span>SQL</span><span>Git &amp; GitHub</span><span>Docker</span></div>
-                    </div>
-                    <div class="skill-group">
-                        <p>Web &amp; Product</p>
-                        <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span><span>Documentation</span></div>
-                    </div>
+                    <div class="skill-group"><p>AI &amp; reasoning</p><div class="skill-list"><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>Agents</span><span>NLP</span><span>Prompt Engineering</span><span>Evaluation</span></div></div>
+                    <div class="skill-group"><p>Vision &amp; machine learning</p><div class="skill-list"><span>OpenCV</span><span>MediaPipe</span><span>Scikit-learn</span><span>Pandas</span><span>Forecasting</span><span>Anomaly Detection</span></div></div>
+                    <div class="skill-group"><p>Backend &amp; data</p><div class="skill-list"><span>Python</span><span>FastAPI</span><span>REST APIs</span><span>WebSockets</span><span>SQLite</span><span>PostgreSQL</span></div></div>
+                    <div class="skill-group"><p>Product &amp; delivery</p><div class="skill-list"><span>React</span><span>Streamlit</span><span>Docker</span><span>GitHub Actions</span><span>Pytest</span><span>Architecture Docs</span></div></div>
                 </div>
             </div>
         </section>
 
-        <section class="section section-tinted" id="credentials">
+        <section class="section section-tinted" id="journey" data-section="journey">
+            <div class="container journey-grid">
+                <div>
+                    <p class="section-label">04 / Engineering journey</p>
+                    <h2>Growing through increasingly complete systems.</h2>
+                    <p class="section-support">My work shows a deliberate progression from fundamentals to applied AI products with stronger engineering boundaries.</p>
+                </div>
+                <div class="timeline">
+                    <article><span>Foundation</span><div><h3>Python and software fundamentals</h3><p>Automation tools, CLI applications, APIs, data handling, Git, testing, and documentation.</p></div></article>
+                    <article><span>Applied AI</span><div><h3>Models connected to real workflows</h3><p>Computer vision, machine learning, RAG, explainable analysis, and interactive application interfaces.</p></div></article>
+                    <article><span>Systems</span><div><h3>Safe agents and full-stack delivery</h3><p>Approval gates, audit trails, privacy boundaries, typed APIs, Docker, CI, and multi-component products.</p></div></article>
+                    <article class="timeline-current"><span>Now</span><div><h3>Building depth and production judgment</h3><p>Improving evaluation, deployment, cloud skills, reliability, and the ability to turn ambitious ideas into dependable software.</p></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="credentials" data-section="credentials">
             <div class="container credentials-grid">
                 <div>
-                    <p class="section-label">04 / Continuous learning</p>
+                    <p class="section-label">05 / Continuous learning</p>
                     <h2>Learning from trusted technology leaders.</h2>
-                    <p class="section-support">My coursework supports the projects I build, with verified training across AI, machine learning, deep learning, Python, and responsible technology.</p>
-                    <a class="text-link" href="https://www.linkedin.com/in/mayank-singh-py/details/certifications/" target="_blank" rel="noreferrer">View all certifications <span aria-hidden="true">↗</span></a>
+                    <p class="section-support">Nineteen verified Coursera course certificates and one specialization support my practical work across AI, machine learning, deep learning, Python, and responsible technology.</p>
+                    <a class="text-link" href="https://www.linkedin.com/in/mayank-singh-py/details/certifications/" target="_blank" rel="noreferrer">Verify all credentials <span aria-hidden="true">↗</span></a>
                 </div>
                 <div class="credential-list">
-                    <div class="credential"><span>Google</span><strong>AI Essentials &amp; Responsible AI</strong><p>Foundations, productivity, prompting, and responsible use.</p></div>
-                    <div class="credential"><span>IBM</span><strong>Machine Learning &amp; Generative AI</strong><p>Python, neural networks, Keras, prompt engineering, and software engineering.</p></div>
-                    <div class="credential"><span>Politecnico di Milano</span><strong>Artificial Intelligence Foundations</strong><p>AI technologies, machine learning, ethics, and legal considerations.</p></div>
+                    <div class="credential"><span>Google</span><strong>AI Essentials &amp; Responsible AI</strong><p>AI foundations, productivity, prompting, responsible use, and staying ahead of the AI curve.</p></div>
+                    <div class="credential"><span>IBM</span><strong>Machine Learning &amp; Generative AI</strong><p>Python, machine learning, neural networks, Keras, prompt engineering, and software engineering.</p></div>
+                    <div class="credential"><span>Politecnico di Milano</span><strong>Artificial Intelligence Foundations</strong><p>AI technologies, machine learning, ethics, platforms, and legal considerations.</p></div>
                 </div>
             </div>
         </section>
 
-        <section class="contact-section">
+        <section class="contact-section" id="contact" data-section="contact">
             <div class="container contact-card">
-                <p class="section-label">05 / What's next</p>
+                <p class="section-label">06 / Let's connect</p>
                 <h2>Let's build something meaningful.</h2>
-                <p>I'm always interested in thoughtful conversations about AI, software, ambitious ideas, and opportunities to learn by building.</p>
+                <p>I'm interested in AI engineering internships, collaborative projects, research-minded conversations, and opportunities to learn by building useful systems with thoughtful people.</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="mailto:mayanksingh.mie@gmail.com">Start a conversation <span aria-hidden="true">→</span></a>
                     <a class="button button-secondary" href="https://www.linkedin.com/in/mayank-singh-py/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+                    <a class="button button-secondary" href="https://github.com/mayanksingh-GIT-CODER" target="_blank" rel="noreferrer">Follow on GitHub</a>
                 </div>
             </div>
         </section>
@@ -214,9 +342,11 @@
 
     <footer>
         <div class="container footer-content">
-            <p>Designed and built by Mayank Singh.</p>
-            <p>Learning in public. Building with purpose.</p>
+            <p>© <span id="current-year">2026</span> Mayank Singh. Designed and built with purpose.</p>
+            <p>Curious enough to explore. Disciplined enough to ship.</p>
         </div>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
 </body>
 </html>
